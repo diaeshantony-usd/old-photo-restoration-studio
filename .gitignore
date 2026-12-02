@@ -29,6 +29,3 @@ models/*
 
 # OS
 .DS_Store
-
-# Third-party colorizer folder: holds an API key in its script and a 286 MB checkpoint (never commit)
-groq_colorizer/
